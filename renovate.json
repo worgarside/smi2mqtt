@@ -1,5 +1,6 @@
 {
   "$schema": "https://docs.renovate-schema.json",
+  "minimumReleaseAge": "7 days",
   "extends": [
     "config:recommended"
   ],
